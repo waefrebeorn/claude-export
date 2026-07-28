@@ -141,9 +141,11 @@ It currently supports:
 
 ---
 
+---
+
 ## License
 
-This project is licensed under the **Waefrebeorn Umbrella License v3.0**.
+This project uses the Waefrebeorn Umbrella License v3.0 for all waefrebeorn code.
 See the [LICENSE](LICENSE) file for the full license text.
 
 The Waefrebeorn Umbrella License is a custom source-available license.
